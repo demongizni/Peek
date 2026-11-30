@@ -4,7 +4,7 @@
     "hotfix_notes": "Исправлена ошибка блокировки peek.exe при установке обновления поверх работающей программы.",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDdPRWRjU2RnT0VlUWQ1SWRJTzAraXRxdWxrdFh2RzIvOU54SmhOS1FhcHh0eXYxSmEzRlp6ZWo1Y052cVdYS2ExaVBsUER2K2ZXUllEdHd6L2pTMFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYxODc1CWZpbGU6UGVla18wLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjMKNTZrS3BCNk1CQ0xUWmhwd3pPQ0N2Nkx3UUc0SVNFcWN2MHJNU21NdFJiUkhsYXhZU2llL1diWU5ZTGpaekJPc25ZQTRKa1dpUTV5eEVzZXBXaVVFQnc9PQo=",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcHhhVjJWeHhRWEpMck5RemR5dEI1cFFuNS90NkE1NWJIZVpCdzFMWm1jVEFUQUIyVUhLcmRyTlZRditQbjVNRlRsKy9lbHk0Ukk2UldSVCtEN2JPdXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYxOTE2CWZpbGU6UGVla18wLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjMKZmxRTG42M2JMVzBUd3lEeU8rZXJ3a1R6K3lGRjJSL3pwZXR6VXQ1Sms2elVHTDFMbmVMTXRvelFwS1RycXg4aVBteWZZNG5OWlZSaFJYT3YveVBERFE9PQo=",
             "url": "https://github.com/demongizni/Peek/releases/download/v0.0.3/Peek_0.0.3_x64-setup.exe"
         }
     }
