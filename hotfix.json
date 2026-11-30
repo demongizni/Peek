@@ -1,10 +1,10 @@
 {
     "version": "0.0.3",
-    "hotfix": 6,
-    "hotfix_notes": "Минималистичный блок обновления и автоматический вывод установщика на передний план.",
+    "hotfix": 7,
+    "hotfix_notes": "Исправлена ошибка блокировки peek.exe при установке обновления поверх работающей программы.",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDYwbDUwanBQRUxUWHp1T3dBK3lId01pQnVUWmQ2SkhoUTdmTlpSTStJSFFuTnpuTk9hcnZqT2dveUdHN1h3ZVhHQkkrT1c4MWZEK3JKRzRQSnZnUXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYxNTg5CWZpbGU6UGVla18wLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjMKR2l3WE5TOWZja2xCTzJXTWRzRXFiYW43THVmSys4T05mK2RuNWNyN1Z1RFRZRE9LaUxVUU5BZXdZWXlGT0RXSFRScStzQllqRUw4ejdERndLeEhGRGc9PQo=",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDdPRWRjU2RnT0VlUWQ1SWRJTzAraXRxdWxrdFh2RzIvOU54SmhOS1FhcHh0eXYxSmEzRlp6ZWo1Y052cVdYS2ExaVBsUER2K2ZXUllEdHd6L2pTMFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYxODc1CWZpbGU6UGVla18wLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjMKNTZrS3BCNk1CQ0xUWmhwd3pPQ0N2Nkx3UUc0SVNFcWN2MHJNU21NdFJiUkhsYXhZU2llL1diWU5ZTGpaekJPc25ZQTRKa1dpUTV5eEVzZXBXaVVFQnc9PQo=",
             "url": "https://github.com/demongizni/Peek/releases/download/v0.0.3/Peek_0.0.3_x64-setup.exe"
         }
     }
