@@ -1,10 +1,10 @@
 {
     "version": "0.0.3",
-    "hotfix": 5,
-    "hotfix_notes": "Мгновенная реакция переключателя Peek Dock без отката состояния при запуске и остановке.",
+    "hotfix": 6,
+    "hotfix_notes": "Минималистичный блок обновления и автоматический вывод установщика на передний план.",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDZZV0wxS0NxQUJkdW5JRXNEclM2ZWRRSDNoYXhBQmV3RGF1SmNwYlJ6Sys5MFZHT1V5eVFZL2w3Rk5uL0x4RVhuNm5qMklzSVQ2c01tenFoNTlGcXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYwOTcyCWZpbGU6UGVla18wLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjMKZklrR0ZmYkJJN3JtY3ArM0VJNm9TT0tQU3ptU2pnQ0dKZ3JzN2luR0RXeE1TQUJBTGVDMnk5b1lxSFBKQmE1Mlh0QmIyM3FGRlp6L2VLS1pnc0tKQUE9PQo=",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDYwbDUwanBQRUxUWHp1T3dBK3lId01pQnVUWmQ2SkhoUTdmTlpSTStJSFFuTnpuTk9hcnZqT2dveUdHN1h3ZVhHQkkrT1c4MWZEK3JKRzRQSnZnUXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYxNTg5CWZpbGU6UGVla18wLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjMKR2l3WE5TOWZja2xCTzJXTWRzRXFiYW43THVmSys4T05mK2RuNWNyN1Z1RFRZRE9LaUxVUU5BZXdZWXlGT0RXSFRScStzQllqRUw4ejdERndLeEhGRGc9PQo=",
             "url": "https://github.com/demongizni/Peek/releases/download/v0.0.3/Peek_0.0.3_x64-setup.exe"
         }
     }
