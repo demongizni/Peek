@@ -1,10 +1,10 @@
 {
     "version": "0.0.3",
-    "hotfix": 8,
-    "hotfix_notes": "Проверка фиксов встроена прямо в кнопку «Проверить сейчас», а кнопка «Обновить» всегда скачивает и запускает установщик в фоне без браузера.",
+    "hotfix": 9,
+    "hotfix_notes": "Добавлена привязка чёлки Peek под верхнюю строку Dock (с автоматическим изменением положения при смене её толщины) и синхронизация стиля, цвета, прозрачности и «Жидкого стекла» с Dock.",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcHpJSlp0dkZvRnFTVTR3SkoyVkxxdHpHbGN3TGxhTkp3MkN0dXg1Y3FucUZWUWhpVXUzSW9oVkpTMnNLa0MyM0lYeUJMNXpyVDM5NzFZS0dRZVI4T3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYyMzA5CWZpbGU6UGVla18wLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjMKcTg3WkVTSFVLSlYwaFIzYXYzRmxaRTQ2dm1MQ1FNRUcxVmZwWkp3V2FVcWlpUTQxMFZ5VE5kMzdUMlVaWWNlcDZrU1FKRmJ1V1E5bE05bnc4cUVNQlE9PQo=",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDBjMnVTYlpseG5teTAwNW15MEV6Ui9TdDV4WGJLblRyV2ZHS3d1UmJva2FxZ0RLM0NaZnNWSTlHcVRZUEFMQWZSNnlLQW9lcjBSMEhpQW5GWG80ckFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYzMDIwCWZpbGU6UGVla18wLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjMKRm1YMmhOcDBhdzhRQTJZT25LVmJ3M2FZcDN2LzdmWTNVZ2ErZFh1aUZBR1gwSy9IMWQ0UzJZUG5idXl0ZVJDNFVTaVlIVlR5OGUvSWtRY1BRQ2xzQUE9PQo=",
             "url": "https://github.com/demongizni/Peek/releases/download/v0.0.3/Peek_0.0.3_x64-setup.exe"
         }
     }
