@@ -1,0 +1,11 @@
+{
+    "version": "0.0.3",
+    "hotfix": 4,
+    "hotfix_notes": "Модуль Peek Dock полностью встроен в жизненный цикл Peek; исправлена проверка фиксов по воздуху (CORS).",
+    "platforms": {
+        "windows-x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDBTTFBSUHRDMEF6Z3NGY0VsKzU2SFA4UGFxeTNydktpMmhBcVhTbTM2YVNGdWc2MjlPdm9CelM1TldDU1picHlaYWhpZ0l2THYzTXpGZUovRVNuc3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYwNTkxCWZpbGU6UGVla18wLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjMKSXVoMDErVVV4Z0lIY3FRZ1k1MzBhOFVGZXJiVGppM0ExZ0c2dFlxYjBUMlE2ODdCTTNld1ZXMThKY2tsZE9yTU9RVkllYWk1M1luNTh0Wk5NYk4rQUE9PQo=",
+            "url": "https://github.com/demongizni/Peek/releases/download/v0.0.3/Peek_0.0.3_x64-setup.exe"
+        }
+    }
+}
