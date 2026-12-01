@@ -1,10 +1,10 @@
 {
     "version": "0.0.4",
-    "hotfix": 5,
-    "hotfix_notes": "Переработанная верхняя строка в стиле Peek (темы как у чёлки, панель быстрого доступа, динамический островок, сдвиг при трее, 3D-питомец без зазора) и полностью фоновая установка обновлений.",
+    "hotfix": 6,
+    "hotfix_notes": "Полностью убрана верхняя строка и её встроенный модуль — лёгкий чистый Peek с фоновыми обновлениями.",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDE0U0paUEM1M3N6bW1DYjFURklFSUVRbFRWQXVSclM1Z1JKa2FBbkZ4VTNUejkyZlBaN2JORXlxWVYyUmV2L2VDVWJCcEwvY3hOZlpLeDQwU28wbUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEwNzQzCWZpbGU6UGVla18wLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjQKYWxLcGhZblJ0cUw1MEd6UE96UjFKdlFDelIrdm40R2JEd0J1K1gyNlRWTCt3VG5sdXNlbmZHNTFUcHVHM3pzbzhTWmxKdmtHWXlOQ0Q3SDYwTDZ1RGc9PQo=",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcC9hYWJCS3FaaUJuWjNHZndib3lmSWk2NmMxaGxSNnF2UlVNUnFqVWtSK0lwckljWUN3bFhYemp2cDFDR0dHRmZuZzg4NWJRcnBIRVRiNlc4NCtRM0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEyMDYyCWZpbGU6UGVla18wLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjQKUGJLZm9PalNkZXJ3VFBxZUl2NE5MZGgxWFAxRFo5ZEovVHBBd3FRNHF2ZStGdyszTHc4ZnJUQW1lbkhqY3FmeHA1UHJwMnJPL3pqWlQyLzV3ZHFCQ1E9PQo=",
             "url": "https://github.com/demongizni/Peek/releases/download/v0.0.4/Peek_0.0.4_x64-setup.exe"
         }
     }
