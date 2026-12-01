@@ -1,10 +1,10 @@
 {
     "version": "0.0.4",
-    "hotfix": 3,
-    "hotfix_notes": "Мгновенная проверка обновлений без ожидания кэша GitHub и полностью фоновая загрузка/установка с отображением процентов.",
+    "hotfix": 4,
+    "hotfix_notes": "Переработанная верхняя строка в стиле Peek: темы как у чёлки, панель быстрого доступа слева, динамический островок с бегущей строкой музыки/временем/погодой, плавный сдвиг при открытии трея и точное прилегание 3D-питомца.",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDhiaFBVb2lhdFZ4QXZGdUlsdnU4RktXamxDUFNUcWNHRFNucmtNY0h5UStMSWt1RVpFRThaQjR6TEdSSEJoaXhRd0JmTlhIcVhscFRROVlCdVZTakFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA4ODEyCWZpbGU6UGVla18wLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjQKOEpiM2lGb0dNRVJTOGY5bmdJOXdHZisrOWhGaWdDU0RxaDRBTVF6aklkeGJrYUVoc0xMcFl4ZS92Z2cvQWJybWVoeHNEZVpBTkZ3emZtM3BibjdiRHc9PQo=",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDJiQnN0N1ExZjkxaFF2SFQwVUg4VnBsd0tNendvQ1l4dWprM0lEeDJqNHB1dUxJYUt3T1pvS094OEMwNDU4U21HZVdMMUxhUjRSVEp5ZzJmSUpqMlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEwMjc4CWZpbGU6UGVla18wLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjQKNzFlQ2lzb0pQcVFLZmIrRnFWM0xTUkYwUTBtNmp1UnRLeHJYR3M2SDBLbW1pTjdGaG5NQjBIY1NQeWRGVGt6c0JKcHZ6OEZmbWh0emprbnE0UnhNQ1E9PQo=",
             "url": "https://github.com/demongizni/Peek/releases/download/v0.0.4/Peek_0.0.4_x64-setup.exe"
         }
     }
