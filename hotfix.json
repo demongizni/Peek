@@ -1,10 +1,10 @@
 {
     "version": "0.0.4",
-    "hotfix": 1,
-    "hotfix_notes": "",
+    "hotfix": 2,
+    "hotfix_notes": "Полноценная верхняя строка меню (во всю ширину экрана, со сдвигом окон/значков и внедрением чёлки в центр строки) + управление полностью внутри настроек Peek.",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcHhLOW9lTUNMdWs2eUJMbTNmVUJtaVBYdDhqNlVxZjc4YVhURUZ3ZXI0dHl1WVZkSm5saTNZU2s3alpETTNPM2U1aTVDSkxFWEtNVEMxaXNjOHhUWWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA3NTk1CWZpbGU6UGVla18wLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjQKSU8vY0hjWWVJclpSMklzS3NDVEdCYlIrbkNCbys4NEZqOVJNSlBrbENOVjNyYStSd0Z1MllYakVuQXQxZkNySm9EcmQ3OGwrTXd6RUtmMGYya2lLQ2c9PQo=",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcHhLOW9lTUNMdWs2eUJMbTNmVUJtaVBYdDhqNlVxZjc4YVhURUZ3ZXI0dHl1WVZkSm5saTNZU2s3alpETTNPM2U1aTVDSkxFWEtNVEMxaXNjOHhUWWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA3ODU3CWZpbGU6UGVla18wLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjQKOEtwbEJqcmZWNWRHcHVPQ015Q1BHc0krRUx6Zk5uS0dEdHc4RWlLMXpYTUxOYnIyV0hnL3RCSzFveFMyeGJDUzhZWVUxMUkzdTBjUkwxeXlnM0lMRFE9PQo=",
             "url": "https://github.com/demongizni/Peek/releases/download/v0.0.4/Peek_0.0.4_x64-setup.exe"
         }
     }
