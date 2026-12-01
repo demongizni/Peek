@@ -1,10 +1,10 @@
 {
     "version": "0.0.4",
-    "hotfix": 2,
-    "hotfix_notes": "Полноценная верхняя строка меню (во всю ширину экрана, со сдвигом окон/значков и внедрением чёлки в центр строки) + управление полностью внутри настроек Peek.",
+    "hotfix": 3,
+    "hotfix_notes": "Мгновенная проверка обновлений без ожидания кэша GitHub и полностью фоновая загрузка/установка с отображением процентов.",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcHhLOW9lTUNMdWs2eUJMbTNmVUJtaVBYdDhqNlVxZjc4YVhURUZ3ZXI0dHl1WVZkSm5saTNZU2s3alpETTNPM2U1aTVDSkxFWEtNVEMxaXNjOHhUWWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA3ODU3CWZpbGU6UGVla18wLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjQKOEtwbEJqcmZWNWRHcHVPQ015Q1BHc0krRUx6Zk5uS0dEdHc4RWlLMXpYTUxOYnIyV0hnL3RCSzFveFMyeGJDUzhZWVUxMUkzdTBjUkwxeXlnM0lMRFE9PQo=",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDhiaFBVb2lhdFZ4QXZGdUlsdnU4RktXamxDUFNUcWNHRFNucmtNY0h5UStMSWt1RVpFRThaQjR6TEdSSEJoaXhRd0JmTlhIcVhscFRROVlCdVZTakFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA4ODEyCWZpbGU6UGVla18wLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjQKOEpiM2lGb0dNRVJTOGY5bmdJOXdHZisrOWhGaWdDU0RxaDRBTVF6aklkeGJrYUVoc0xMcFl4ZS92Z2cvQWJybWVoeHNEZVpBTkZ3emZtM3BibjdiRHc9PQo=",
             "url": "https://github.com/demongizni/Peek/releases/download/v0.0.4/Peek_0.0.4_x64-setup.exe"
         }
     }
