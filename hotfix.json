@@ -4,7 +4,7 @@
     "hotfix_notes": "",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDN4d0lmekdOcjBEL01yOW9rWHRvbVpsNFFzWVFsaFpySTN0MzZyQWdmc1JiblQ2UnJOa2g4OW1ROUZmMWJSMVhOZ0N6cHVVMVloWjM5WlNOTEplY1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA1Njk0CWZpbGU6UGVla18wLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjQKbFdtN0tNWWplbU8vOUNwZFd0Mk5LZGhQWVVBUEM5ZnlDMkN2djhCTnV5VERZZlZYMTBicmw1eTVtVzVUaUJtWnAzVS9RNnExQUt3NmtocGdlSmFmQXc9PQo=",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcHhwa3BOeGZmcm0yOVpBdEhjUUI4VkxZSU9GWHdVVitNci96a0pFbHQ2VEt6RTZPa0NYMERzQzQrbzJhazhIWVcyQU1vd1hXVUpqbVpzWkJhd1lyeUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA2MjczCWZpbGU6UGVla18wLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjQKaHgrSVN4NWU4Z1R3K2hzZjkzcFZhNlMxSDJHVGgveTdkMWFBSjJGaEREUUt6dWNacTJGTmhqU09CQUVud3B1a1QrSlNLQjBVQUZ4RXJ6ZzNBMTZPREE9PQo=",
             "url": "https://github.com/demongizni/Peek/releases/download/v0.0.4/Peek_0.0.4_x64-setup.exe"
         }
     }
