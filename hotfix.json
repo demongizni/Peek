@@ -1,11 +1,11 @@
 {
-    "version": "0.0.3",
-    "hotfix": 10,
-    "hotfix_notes": "Установщик больше не прерывается при запуске из-под Peek, автоматически закрывается после установки и сразу запускает Peek без лишних вопросов.",
+    "version": "0.0.4",
+    "hotfix": 1,
+    "hotfix_notes": "",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDk3OGNWVjJUbDN4cDhtcEx1b0cxZlBybER5Z3N2ZGVLMG4zcCsxUDFZV3FrZklYRTRBQ2hSWUpMOW9WNCt3em9UTEpDR3NDY0dlSmR4NEh0Y0xTK3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY3MDUxCWZpbGU6UGVla18wLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjMKOFhSYzRjOVFSZk13T3BnS1JEc0dxZVJzR0tLSllkRlFzNEdRdEo2ZEJwUXZUc0p1S1BtTjh1bS9ocHdiTlJ3eUtDaHlWUXQ4S1lGeHlSdndoSVFkRHc9PQo=",
-            "url": "https://github.com/demongizni/Peek/releases/download/v0.0.3/Peek_0.0.3_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2t2aDVsb3BGcDU1TnlnMTc2ZklFUmJ4YTN5QnhYdWpqRFFMcHhuYVhYMjN0NEE2RnVsRTRtVzlPRXJnOEJyVFlJYS9XSlB6MHo0dE1SVW1jWGdlci94NURxTXU1MlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA0MzM1CWZpbGU6UGVla18wLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjQKTG1JaDZFcmpDZkJYeUJPQXhZdUc3NnN2UVFjeG9WT3lkT1NmOHZwd3REOGZhZi9nQnBCS1BjNTlqeENTNnlIZjVrT2ZXWVF4UTJtOUlOamxrcWNLQmc9PQo=",
+            "url": "https://github.com/demongizni/Peek/releases/download/v0.0.4/Peek_0.0.4_x64-setup.exe"
         }
     }
 }
